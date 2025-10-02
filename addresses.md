@@ -1,0 +1,8 @@
+
+  DiamondCutFacet deployed at: 0xE2c68F698D46764764623dEaA90237571A5040fD
+  DiamondLoupeFacet deployed at: 0xbfF86631e5f4Ef571ad0b308F5e75c13e6B3ac9D
+  ERC20Facet deployed at: 0x60fF27b494e944b14372EDab1FdeEba3c51f062A
+  Diamond deployed at: 0xf19e271f9fDbC284396b4353db1557774Db94d7d
+   SwapFacet deployed at: 0xC31a8978cf6244FcdAF620157E5390F3AB165bFe
+  MultisigFacet deployed at: 0x5B158909253953342FE23A453880DF0504CFD8b2
+  ERC20MetaURIFacet deployed at: 0x2BD4768f579cd0f707653287d6FbE4BED814b7B0
